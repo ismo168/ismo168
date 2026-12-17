@@ -41,7 +41,7 @@ underrepresented African languages.
 
 ## Education
 
-- PhD in Public Health – Medical Informatics
+- PhD in informatics / Medical Informatics
 - Master's Degree in Health Engineering
 - Bachelor's Degree in Biomedical Engineering
 
